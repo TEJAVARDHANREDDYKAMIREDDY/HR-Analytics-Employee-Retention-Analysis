@@ -4,7 +4,7 @@
 
 This project focuses on Employee Retention and Attrition Analysis using HR workforce data. The primary objective is to identify the factors influencing employee turnover and provide actionable insights that help organizations improve employee retention, workforce planning, productivity, and overall HR decision-making.
 
-The project combines SQL, Excel, Power BI, and Tableau to perform data cleaning, transformation, exploratory analysis, visualization, and reporting. Interactive dashboards were developed to monitor workforce trends and uncover hidden patterns related to employee attrition. Based on HR_Analytics_Project.pdf. 【1-9abf98】
+The project combines SQL, Excel, Power BI, and Tableau to perform data cleaning, transformation, exploratory analysis, visualization, and reporting. Interactive dashboards were developed to monitor workforce trends and uncover hidden patterns related to employee attrition.
 
 ---
 
@@ -81,21 +81,21 @@ The dashboard enables HR teams and management to:
 
 ## Project Deliverables
 
-✅ Raw HR Dataset
+- Raw HR Dataset
 
-✅ Cleaned HR Dataset
+- Cleaned HR Dataset
 
-✅ SQL Analysis Scripts
+- SQL Analysis Scripts
 
-✅ Power BI Dashboard
+- Power BI Dashboard
 
-✅ Tableau Dashboard
+- Tableau Dashboard
 
-✅ Excel Dashboard
+- Excel Dashboard
 
-✅ Business Insights & Findings
+- Business Insights & Findings
 
-✅ Project Documentation
+- Project Documentation
 
 ---
 
